@@ -3,14 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>reneezhu · Frontend Developer 個人品牌網站</title>
-  <meta name="description" content="這是一個個人品牌網站，用於介紹前端工程師的背景、技能、作品集與聯絡方式，展示專業能力與創作成果。">
+  <title>Nova Dev · Frontend Developer 個人網站</title>
+  <meta name="description" content="這是一個個人品牌網站，用來介紹個人背景、技能專長、作品集展示以及聯絡方式，呈現前端工程師的專業形象與開發能力。">
 
   <style>
     /* CSS:BASE-START */
-    *,
-    *::before,
-    *::after {
+    * {
       box-sizing: border-box;
     }
 
@@ -23,16 +21,14 @@
     }
 
     .page {
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
+      width: 100%;
+      overflow-x: hidden;
     }
 
     .container {
-      width: 100%;
-      max-width: 1100px;
+      max-width: 1200px;
       margin: 0 auto;
-      padding: 0 16px;
+      padding: 1.5rem;
     }
 
     img {
@@ -42,7 +38,7 @@
     }
 
     a {
-      color: #22d3ee;
+      color: #38bdf8;
       text-decoration: none;
     }
 
@@ -51,19 +47,19 @@
     }
 
     .section {
-      padding: 64px 0;
+      padding: 3rem 0;
     }
 
     .section-title {
-      margin-bottom: 16px;
       font-size: 1.75rem;
+      margin-bottom: 1rem;
+      color: #f8fafc;
     }
 
-    /* Header */
     .site-header {
       position: sticky;
       top: 0;
-      background-color: #020617;
+      background-color: rgba(15, 23, 42, 0.95);
       border-bottom: 1px solid #1e293b;
       z-index: 10;
     }
@@ -72,18 +68,18 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 16px 0;
+      padding: 1rem 1.5rem;
     }
 
-    .nav-logo {
+    .logo {
       font-weight: bold;
-      font-size: 1.1rem;
+      font-size: 1.2rem;
+      color: #38bdf8;
     }
 
     .nav-links {
       display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
+      gap: 1rem;
     }
 
     .nav-link {
@@ -91,10 +87,10 @@
     }
 
     footer {
-      margin-top: auto;
-      padding: 24px 0;
       text-align: center;
+      padding: 2rem 1rem;
       font-size: 0.85rem;
+      color: #94a3b8;
       border-top: 1px solid #1e293b;
     }
     /* CSS:BASE-END */
@@ -106,17 +102,18 @@
 
     .hero-title {
       font-size: 2rem;
-      margin-bottom: 16px;
+      margin-bottom: 1rem;
+      color: #f1f5f9;
     }
 
     .hero-text {
-      margin-bottom: 16px;
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+      color: #cbd5f5;
     }
 
     .hero-image {
-      margin-top: 24px;
-      border-radius: 8px;
-      overflow: hidden;
+      margin-top: 2rem;
     }
     /* CSS:HERO-END */
 
@@ -146,14 +143,18 @@
         font-size: 2.5rem;
       }
 
+      .nav-link {
+        font-size: 1rem;
+      }
+
       .section {
-        padding: 96px 0;
+        padding: 4rem 0;
       }
     }
 
     @media (min-width: 1024px) {
-      .nav-links {
-        gap: 24px;
+      .container {
+        padding: 2rem;
       }
     }
     /* CSS:RWD-END */
@@ -162,18 +163,17 @@
 
 <body>
   <div class="page">
-
     <header class="site-header">
-      <div class="container nav">
-        <div class="nav-logo">reneezhu · Frontend Dev</div>
-        <nav class="nav-links">
+      <nav class="nav">
+        <div class="logo">Nova Dev · Frontend</div>
+        <div class="nav-links">
           <a class="nav-link" href="#hero">首頁</a>
           <a class="nav-link" href="#about">關於我</a>
           <a class="nav-link" href="#skills">技能</a>
           <a class="nav-link" href="#projects">作品集</a>
           <a class="nav-link" href="#contact">聯絡我</a>
-        </nav>
-      </div>
+        </div>
+      </nav>
     </header>
 
     <main>
@@ -181,22 +181,17 @@
       <!-- SECTION:HERO-START -->
       <section id="hero" class="section section-hero">
         <div class="container">
-          <h1 class="hero-title">這裡是個人品牌網站的主視覺區（Hero 區）</h1>
-
+          <h1 class="hero-title">個人品牌網站主視覺區（Hero Section 占位）</h1>
           <p class="hero-text">
-            這裡未來會放一句話自我介紹、核心職稱（例如 Frontend Developer），以及簡單的個人定位描述。
+            這裡將放置一句話自我介紹、核心職稱（例如 Frontend Developer）以及主要行動呼籲，例如瀏覽作品集或下載履歷。
           </p>
-
           <p class="hero-text">
-            也會加入行動呼籲，例如「瀏覽作品集」或「下載履歷」，作為整個網站的入口引導。
+            之後會用 Section SDD 的 Prompt 產生正式文案與版面，再把整個 section 程式碼貼回來取代這一區。
           </p>
-
-          <p>
-            ※ 提示：之後會用 Section SDD 的 Prompt 產生正式文案與版面，再把整個 section 貼回來取代這一區。
-          </p>
-
           <div class="hero-image">
-            <img src="0328.png" alt="在筆電前撰寫程式碼的前端開發者" loading="lazy">
+            <img src="https://source.unsplash.com/800x600/?developer,laptop"
+                 alt="在筆電前撰寫程式碼的前端開發者"
+                 loading="lazy">
           </div>
         </div>
       </section>
@@ -207,7 +202,7 @@
         <div class="container">
           <h2 id="about-heading" class="section-title">關於我（之後會用 Section SDD 替換）</h2>
           <p>
-            這裡目前是 About 區的占位內容，未來會放入個人背景、經歷與轉職故事等資訊。
+            這裡目前是 About 區的占位內容，未來將介紹個人背景、經歷以及專業定位。
           </p>
           <p>
             之後會用 Section SDD 的 Prompt 產生新的 section，請把新的 section 程式碼整段貼在這兩個註解中間，完全取代現在這一區。
@@ -221,7 +216,7 @@
         <div class="container">
           <h2 id="skills-heading" class="section-title">技能（之後會用 Section SDD 替換）</h2>
           <p>
-            這裡目前是 Skills 區的占位內容，未來會展示前端技術、工具與相關能力。
+            這裡目前是 Skills 區的占位內容，未來會列出前端技術、工具以及相關能力。
           </p>
           <p>
             之後會用 Section SDD 的 Prompt 產生新的 section，請把新的 section 程式碼整段貼在這兩個註解中間，完全取代現在這一區。
@@ -235,7 +230,7 @@
         <div class="container">
           <h2 id="projects-heading" class="section-title">作品集（之後會用 Section SDD 替換）</h2>
           <p>
-            這裡目前是 Projects 區的占位內容，未來會放入專案作品卡片、圖片與簡介。
+            這裡目前是 Projects 區的占位內容，未來會展示網站作品、設計案例與專案說明。
           </p>
           <p>
             之後會用 Section SDD 的 Prompt 產生新的 section，請把新的 section 程式碼整段貼在這兩個註解中間，完全取代現在這一區。
@@ -249,15 +244,14 @@
         <div class="container">
           <h2 id="contact-heading" class="section-title">聯絡我（之後會用 Section SDD 替換）</h2>
           <p>
-            這裡目前是 Contact 區的占位內容，未來會放入 Email、電話與社群連結。
+            這裡目前是 Contact 區的占位內容，未來會提供 Email、電話以及社群連結。
           </p>
           <p>
             之後會用 Section SDD 的 Prompt 產生新的 section，請把新的 section 程式碼整段貼在這兩個註解中間，完全取代現在這一區。
           </p>
-
           <ul>
-            <li><a href="mailto:hello@example.com">Email：hello@example.com</a></li>
-            <li><a href="tel:+886900000000">電話：+886 900 000 000</a></li>
+            <li><a href="mailto:hello@example.com">Email 聯絡</a></li>
+            <li><a href="tel:+886900000000">電話聯絡</a></li>
             <li><a href="https://github.com/yourname">GitHub</a></li>
             <li><a href="https://www.linkedin.com/in/yourname">LinkedIn</a></li>
           </ul>
@@ -268,11 +262,8 @@
     </main>
 
     <footer>
-      <div class="container">
-        <p>© 2026 reneezhu · Frontend Developer. All rights reserved.</p>
-      </div>
+      © 2026 Nova Dev · Frontend Developer. All rights reserved.
     </footer>
-
   </div>
 </body>
 </html>
