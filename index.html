@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CC · Frontend Developer 個人網站</title>
+  <title>ChenChih Lee · Frontend Developer 個人網站</title>
   <meta name="description" content="這是一個前端工程師的個人品牌網站，將用來介紹個人背景、技能、作品集與聯絡方式，並展示專業能力與實務經驗。">
 
   <style>
@@ -20,6 +20,7 @@
       line-height: 1.6;
       background-color: #0f172a;
       color: #e5e7eb;
+      overflow-x: hidden;
     }
 
     .page {
@@ -33,6 +34,7 @@
       max-width: 1200px;
       margin: 0 auto;
       padding: 0 16px;
+      overflow: hidden;
     }
 
     img {
@@ -44,10 +46,15 @@
     a {
       color: #38bdf8;
       text-decoration: none;
+      word-break: break-word;
     }
 
     a:hover {
       text-decoration: underline;
+    }
+
+    p {
+      word-break: break-word;
     }
 
     .section {
@@ -73,6 +80,8 @@
       justify-content: space-between;
       align-items: center;
       padding: 12px 0;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .nav-logo {
@@ -82,7 +91,9 @@
 
     .nav-menu {
       display: flex;
-      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
     }
 
     .nav-link {
@@ -175,7 +186,7 @@
 
     <header class="site-header">
       <div class="container nav">
-        <div class="nav-logo">Alex Chen · Frontend Dev</div>
+        <div class="nav-logo">ChenChih Lee · Frontend Dev</div>
         <nav class="nav-menu">
           <a href="#hero" class="nav-link">首頁</a>
           <a href="#about" class="nav-link">關於我</a>
